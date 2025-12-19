@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Impact Media</title>
+    <link rel="stylesheet" href="style.css?v=6">
+    <link rel="icon" type="image/png" href="img/icon/icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q0BMH483D8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-Q0BMH483D8');
+</script>
+<body>
+
+    <header>
+        <a href="./" class="logo">
+            <img src="img/icon/logo.png" alt="Impact Media Logo">
+        </a>
+
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="portfolio">Portfolio</a></li>
+                <li><a href="oferta">Oferta</a></li>
+                <li><a href="o-nas">O nas</a></li>
+                <li><a href="kontakt">Kontakt</a></li>
+            </ul>
+
+            <div class="header-socials mobile-socials">
+                <a href="https://www.instagram.com/impactmediasn/" target="_blank"><img src="img/icon/instagram.png" alt="Instagram"></a>
+                <a href="https://www.youtube.com/c/BIKEITPL" target="_blank"><img src="img/icon/youtube.png" alt="YouTube"></a>
+            </div>
+        </nav>
+
+        <div class="header-socials desktop-only">
+            <a href="https://www.instagram.com/impactmediasn/" target="_blank"><img src="img/icon/instagram.png" alt="Instagram"></a>
+            <a href="https://www.youtube.com/c/BIKEITPL" target="_blank"><img src="img/icon/youtube.png" alt="YouTube"></a>
+        </div>
+    </header>
+
+    <div class="filters-container">
+        <div class="main-filter-group">
+            <button class="main-filter-btn active" onclick="switchMainTab('foto')">FOTO</button>
+            <button class="main-filter-btn" onclick="switchMainTab('wideo')">WIDEO</button>
+        </div>
+    </div>
+
+  <section id="categories-view" class="categories-wall">
+
+     <div class="category-tile type-foto" onclick="openCategory('artystyczne', 'Fotografia Artystyczna')">
+         <img src="img/artystyczne/DSC01211-Edit.webp"
+              alt="Fotografia artystyczna i kreatywne sesje portretowe Bielsko-Biała">
+         <div class="category-label">
+             <h3>Artystyczne</h3>
+
+         </div>
+     </div>
+
+     <div class="category-tile type-foto" onclick="openCategory('motoryzacja', 'Motoryzacja')">
+         <img src="img/motoryzacja/porsche_clean.webp"
+              alt="Fotografia motoryzacyjna Bielsko zdjęcia samochodów i sesje dla dealerów">
+         <div class="category-label">
+             <h3>Motoryzacja</h3>
+
+         </div>
+     </div>
+
+     <div class="category-tile type-foto" onclick="openCategory('produktowe', 'Fotografia Produktowa')">
+         <img src="img/produktowe/SUPERDH_FASTHOUSE-1.webp"
+              alt="Fotografia produktowa Bielsko zdjęcia reklamowe e-commerce i packshoty">
+         <div class="category-label">
+             <h3>Produktowe</h3>
+
+         </div>
+     </div>
+
+     <div class="category-tile type-foto" onclick="openCategory('lifestyle', 'Lifestyle')">
+         <img src="img/lifestyle/Hertz_Fitness-1.webp"
+              alt="Fotografia lifestyle i wizerunkowa dla firm Bielsko content marketing"
+              style="object-position: top;">
+         <div class="category-label">
+             <h3>Lifestyle</h3>
+
+         </div>
+     </div>
+
+     <div class="category-tile type-foto" onclick="openCategory('reportaz', 'Reportaż')">
+         <img src="img/reportaz/osp_zarzecze-14.webp"
+              alt="Profesjonalny reportaż z eventów i wydarzeń Bielsko-Biała fotograf reportażowy">
+         <div class="category-label">
+             <h3>Reportaż</h3>
+
+         </div>
+     </div>
+
+     <div class="category-tile type-foto" onclick="openCategory('sportowe', 'Fotografia Sportowa')">
+         <img src="img/sportowe/konkurs_1-1.webp"
+              alt="Fotografia sportowa dynamiczne zdjęcia zawodów i treningów">
+         <div class="category-label">
+             <h3>Sportowe</h3>
+
+         </div>
+     </div>
+
+     <div class="category-tile type-wideo section-hidden" onclick="openCategory('reklama', 'Reklamy i TV')">
+         <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=2000&auto=format&fit=crop"
+              alt="Produkcja filmowa i spoty reklamowe dla firm Bielsko-Biała">
+         <div class="category-label">
+             <h3>Reklamy</h3>
+
+         </div>
+     </div>
+
+     <div class="category-tile type-wideo section-hidden" onclick="openCategory('rolki', 'Social Media / Reels')">
+         <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1974&auto=format&fit=crop"
+              alt="Tworzenie rolek Instagram Reels i TikTok Bielsko wideo social media">
+         <div class="category-label">
+             <h3>Rolki</h3>
+
+         </div>
+     </div>
+ </section>
+
+    <section id="gallery-view" class="gallery-view-container section-hidden">
+
+    <div class="gallery-nav">
+        <button class="btn-back" onclick="backToCategories()">&larr; Wróć do kategorii</button>
+        <span id="gallery-title" class="current-category-title">Tytuł Kategorii</span>
+    </div>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-image cat-artystyczne" onclick="openLightbox(this)">
+            <img src="img/artystyczne/1.webp" alt="Kreatywna fotografia portretowa czarno-biała">
+        </div>
+        <div class="gallery-image cat-artystyczne" onclick="openLightbox(this)">
+            <img src="img/artystyczne/2.webp" alt="Artystyczna sesja zdjęciowa studio Bielsko">
+        </div>
+        <div class="gallery-image cat-artystyczne" onclick="openLightbox(this)">
+            <img src="img/artystyczne/DSC01211-Edit.webp" alt="Fotografia modowa high-fashion gra światłem">
+        </div>
+        <div class="gallery-image cat-artystyczne" onclick="openLightbox(this)">
+            <img src="img/artystyczne/DSC04299_8x11-kopia.webp" alt="Abstrakcyjna fotografia artystyczna portfolio">
+        </div>
+        <div class="gallery-image cat-artystyczne" onclick="openLightbox(this)">
+            <img src="img/artystyczne/DSC04416_01-kopia.webp" alt="Klimatyczna sesja zdjęciowa w plenerze">
+        </div>
+        <div class="gallery-image cat-artystyczne" onclick="openLightbox(this)">
+            <img src="img/artystyczne/Q1_u2.webp" alt="Fotograf artysta Bielsko-Biała projekty kreatywne">
+        </div>
+
+       <div class="gallery-image cat-motoryzacja" onclick="openLightbox(this)">
+            <img src="img/motoryzacja/audi_subaru_clean.webp" alt="Fotografia motoryzacyjna Audi i Subaru sesja nocna">
+        </div>
+        <div class="gallery-image cat-motoryzacja" onclick="openLightbox(this)">
+            <img src="img/motoryzacja/bmw_kompozycja_2.webp" alt="Profesjonalna sesja BMW fotografia samochodowa Bielsko">
+        </div>
+        <div class="gallery-image cat-motoryzacja" onclick="openLightbox(this)">
+            <img src="img/motoryzacja/porsche_clean.webp" alt="Porsche 911 fotografia reklamowa samochodu">
+        </div>
+        <div class="gallery-image cat-motoryzacja" onclick="openLightbox(this)">
+            <img src="img/motoryzacja/EQE_AMG_V3.png" alt="Mercedes EQE AMG retusz i postprodukcja motoryzacyjna">
+        </div>
+
+        <div class="gallery-image cat-motoryzacja" onclick="openLightbox(this)">
+            <img src="img/motoryzacja/bus_commercial_1.webp" alt="Fotografia floty transportowej busy dostawcze">
+        </div>
+        <div class="gallery-image cat-motoryzacja" onclick="openLightbox(this)">
+            <img src="img/motoryzacja/bus_commercial_2.webp" alt="Sesja zdjęciowa dla firmy transportowej wizerunek floty">
+        </div>
+        <div class="gallery-image cat-motoryzacja" onclick="openLightbox(this)">
+            <img src="img/motoryzacja/bus_commercial_3.webp" alt="Fotografia użytkowa pojazdów komercyjnych">
+        </div>
+        <div class="gallery-image cat-motoryzacja" onclick="openLightbox(this)">
+            <img src="img/motoryzacja/bus_commercial_4.webp" alt="Zdjęcia reklamowe busów do katalogu">
+        </div>
+        <div class="gallery-image cat-motoryzacja" onclick="openLightbox(this)">
+            <img src="img/motoryzacja/bus_commercial_5.webp" alt="Profesjonalna prezentacja floty samochodowej">
+        </div>
+
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/SUPERDH_FASTHOUSE-1.webp" alt="Fotografia produktowa kasku Fasthouse packshot">
+        </div>
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/SUPERDH_FASTHOUSE-2.webp" alt="Zdjęcia produktów do sklepu internetowego e-commerce">
+        </div>
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/SUPERDH_FASTHOUSE-3.webp" alt="Detale produktu fotografia reklamowa akcesoriów sportowych">
+        </div>
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/SUPERDH_FASTHOUSE-7.webp" alt="Fotograf produktowy Bielsko zdjęcia sprzętu rowerowego">
+        </div>
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/SUPERDH_FASTHOUSE-8.webp" alt="Profesjonalne zdjęcia produktowe na czarnym tle">
+        </div>
+
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/ig_post_1_small.webp" alt="Content marketing na Instagram zdjęcia produktowe flatlay">
+        </div>
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/ig_post_2_small.webp" alt="Fotografia reklamowa do social media">
+        </div>
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/shogun_produktowe_2_1.webp" alt="Sesja produktowa Shogun oświetlenie studyjne">
+        </div>
+
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/phone_edit.png" alt="Retusz zdjęć produktowych elektronika">
+        </div>
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/TLD_1.png" alt="Zdjęcia odzieży sportowej Troy Lee Designs">
+        </div>
+
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/kompozycja.webp" alt="Kreatywna kompozycja produktowa fotografia reklamowa">
+        </div>
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/DSC04518.webp" alt="Fotografia przedmiotów luksusowych Bielsko">
+        </div>
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/DSC04553.webp" alt="Studyjna fotografia reklamowa detali">
+        </div>
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/DSC04619.webp" alt="Packshoty wysokiej jakości Bielsko-Biała">
+        </div>
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/DSC09038.webp" alt="Zdjęcia do katalogów produktowych">
+        </div>
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/DSC09199-Edit-2.webp" alt="Obróbka zdjęć produktowych dla sklepów online">
+        </div>
+        <div class="gallery-image cat-produktowe" onclick="openLightbox(this)">
+            <img src="img/produktowe/DSC09335-Edit-1.webp" alt="Fotograf reklamowy Śląsk realizacje">
+        </div>
+
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/Blazej_premiere-1.webp" alt="Męska sesja wizerunkowa fotografia mody Bielsko">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/Blazej_premiere-3.webp" alt="Portret biznesowy i lifestyle w plenerze">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/Blazej_premiere-4.webp" alt="Sesja zdjęciowa na potrzeby marki osobistej">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/Blazej_premiere-6.webp" alt="Fotografia wizerunkowa dla mężczyzn styl urban">
+        </div>
+
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/Hertz_Fitness-1.webp" alt="Fotografia sportowa na siłowni Hertz Fitness">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/Hertz_Fitness-2.webp" alt="Sesja wizerunkowa dla klubu fitness Bielsko">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/Hertz_Fitness-3.webp" alt="Zdjęcia trenerów personalnych podczas pracy">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/Hertz_Fitness-4.webp" alt="Fotografia reklamowa sprzętu fitness">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/Hertz_Fitness-5.webp" alt="Klimatyczna sesja sportowa na siłowni">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/Hertz_Fitness-6.webp" alt="Motywacja i sport fotografia reklamowa">
+        </div>
+
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/DSC03548.webp" alt="Naturalna fotografia lifestyle emocje">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/DSC07129-Edit.webp" alt="Sesje zdjęciowe dla influencerów Bielsko">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/DSC07141-Edit.webp" alt="Fotografia portretowa w naturalnym świetle">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/DSC07148-Edit.webp" alt="Kobieca sesja wizerunkowa w plenerze">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/DSC07154-Edit.webp" alt="Profesjonalny fotograf portretowy Bielsko-Biała">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/DSC07269.webp" alt="Zdjęcia do portfolio dla modelek">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/DSC07281.webp" alt="Lifestylowa sesja zdjęciowa w mieście">
+        </div>
+        <div class="gallery-image cat-lifestyle" onclick="openLightbox(this)">
+            <img src="img/lifestyle/DSC07344.webp" alt="Fotografia reklamowa odzieży i dodatków">
+        </div>
+
+       <div class="gallery-image cat-reportaz" onclick="openLightbox(this)">
+            <img src="img/reportaz/osp_zarzecze-8.webp" alt="Reportaż z wydarzenia strażackiego OSP Zarzecze">
+        </div>
+        <div class="gallery-image cat-reportaz" onclick="openLightbox(this)">
+            <img src="img/reportaz/osp_zarzecze-9.webp" alt="Fotografia reportażowa dokumentacja eventu">
+        </div>
+        <div class="gallery-image cat-reportaz" onclick="openLightbox(this)">
+            <img src="img/reportaz/osp_zarzecze-14.webp" alt="Fotograf na eventy firmowe i okolicznościowe Bielsko">
+        </div>
+        <div class="gallery-image cat-reportaz" onclick="openLightbox(this)">
+            <img src="img/reportaz/osp_zarzecze-21.webp" alt="Profesjonalny reportaż z uroczystości">
+        </div>
+
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/TransMadeira_Day3-15.webp" alt="Fotografia sportowa MTB Trans Madeira enduro">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/TransMadeira_Day3-16.webp" alt="Zdjęcia rowerowe w górach wyścigi MTB">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/TransMadeira_Day3-17.webp" alt="Dynamiczna fotografia sportowa akcji">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/TransMadeira_Day4-3.webp" alt="Relacja fotograficzna z zawodów sportowych">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/TransMadeira_Day5-2.webp" alt="Sporty ekstremalne fotografia rowerowa">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/TransMadeira_Day6_9x16-10.webp" alt="Pionowe zdjęcia sportowe na social media reels">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/TransMadeira_Day6_9x16-11.webp" alt="Sesja zdjęciowa zawodników enduro">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/TransMadeira_Day6_9x16-13.webp" alt="Fotograf sportowy podróżniczy Madera">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/TransMadeira_Day6_9x16-4.webp" alt="Profesjonalne zdjęcia kolarstwa górskiego">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/TransMadeira_Day6_9x16-5.webp" alt="Fotografia outdoor i sportowa">
+        </div>
+
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/Polana-3.webp" alt="Sesja zdjęciowa na trasach rowerowych w Bielsku">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/Polana-16.webp" alt="Fotografia rowerowa Beskidy Enduro Trails">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/Polana-20.webp" alt="Dynamiczne ujęcia rowerzystów w lesie">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/Polana-21.webp" alt="Fotograf sportowy Bielsko-Biała sesje w ruchu">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/polana_freeride-9.webp" alt="Freeride MTB sesja zdjęciowa skoki">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/polana_freeride-10.webp" alt="Ekstremalne kolarstwo górskie fotografia">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/polana_freeride-11.webp" alt="Fotografia sportowa dla marek rowerowych">
+        </div>
+
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/Tomek_zlotygron-2.webp" alt="Fotografia narciarska i snowboardowa Złoty Groń">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/Tomek_zlotygron-3.webp" alt="Zimowa sesja sportowa na stoku">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/Tomek_zlotygron-6.webp" alt="Zdjęcia snowboardowe w akcji">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/Tomek_zlotygron-9.webp" alt="Fotograf sportów zimowych Beskidy">
+        </div>
+
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/DSC00681-Edit.webp" alt="Portfolio fotografa sportowego">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/DSC00733-Edit.webp" alt="Emocje w sporcie fotografia czarno-biała">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/DSC01987.webp" alt="Reportaż z zawodów sportowych">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/DSC02001.webp" alt="Profesjonalna obsługa fotograficzna imprez sportowych">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/DSC02019.webp" alt="Zdjęcia sportowe wysokiej rozdzielczości">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/DSC03995.webp" alt="Sesje zdjęciowe dla klubów sportowych">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/DSC04048-Edit.webp" alt="Artystyczna fotografia ruchu i dynamiki">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/DSC04126.webp" alt="Fotograf Bielsko sport i rekreacja">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/DSC04299_8x11.webp" alt="Kreatywne ujęcia sportowe portfolio">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/DSC04416_01.webp" alt="Fotografia outdoorowa w górach">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/konkurs_1-1.webp" alt="Nagradzana fotografia sportowa">
+        </div>
+        <div class="gallery-image cat-sportowe" onclick="openLightbox(this)">
+            <img src="img/sportowe/highlits-chromatic_2.webp" alt="Eksperymentalna fotografia sportowa edycja">
+        </div>
+
+
+        <div class="gallery-image cat-reklama" data-video-src="https://www.youtube.com/embed/ScMzIvxBSi4?autoplay=1" onclick="openLightboxVideo(this)">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=2000&auto=format&fit=crop"
+                 alt="Produkcja filmów reklamowych i wideo marketing Bielsko">
+            <div class="video-badge">▶</div>
+        </div>
+
+        <div class="gallery-image cat-rolki" data-video-src="https://www.youtube.com/embed/LXb3EKWsInQ?autoplay=1" onclick="openLightboxVideo(this)">
+            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1974&auto=format&fit=crop" style="aspect-ratio: 9/16; object-fit: cover;"
+                 alt="Tworzenie rolek i contentu wideo na social media">
+            <div class="video-badge">▶</div>
+        </div>
+
+    </div>
+</section>
+
+     <footer>
+    <div class="footer-container">
+
+        <div class="footer-left">
+            <a href="./" class="footer-logo">
+                <img src="img/icon/logo.png" alt="Impact Media - Fotograf i Produkcja Wideo Bielsko-Biała">
+            </a>
+            <p class="copyright">&copy; 2025 Impact Media. Wszelkie prawa zastrzeżone.</p>
+
+            <div class="footer-seo-info" style="margin-top: 20px; font-size: 11px; color: #666; line-height: 1.6; max-width: 350px;">
+                <strong>Studio: Bielsko-Biała (Śląsk).</strong><br>
+                Specjalizacja: Fotografia motoryzacyjna, produktowa, sportowa i lifestyle.<br>
+                Produkcja filmowa, teledyski i content marketing (Reels/TikTok).
+            </div>
+        </div>
+
+        <div class="footer-right">
+
+            <div class="footer-nav">
+                <a href="portfolio" title="Zobacz nasze portfolio foto i wideo">Portfolio</a>
+                <a href="o-nas" title="Poznaj zespół fotografów z Bielska">O nas</a>
+                <a href="kontakt" title="Skontakuj sie z nami" >Kontakt</a>
+            </div>
+
+            <address class="footer-contact-line" style="font-style: normal;">
+                <a href="mailto:impactmediasn@gmail.com">impactmediasn@gmail.com</a>
+                <span class="sep">/</span>
+                <a href="tel:+48794430163">+48 794 430 163</a>
+            </address>
+
+        </div>
+    </div>
+</footer>
+
+    <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+        <span class="lightbox-close">&times;</span>
+        <div id="lightbox-content"></div>
+    </div>
+
+    <script>
+        // DOM Elements
+        const categoriesView = document.getElementById('categories-view');
+        const galleryView = document.getElementById('gallery-view');
+        const galleryTitle = document.getElementById('gallery-title');
+        const filterBtns = document.querySelectorAll('.main-filter-btn');
+
+        // 1. Przełączanie FOTO / WIDEO (Główny poziom)
+        function switchMainTab(type) {
+            // Update przycisków
+            filterBtns.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            // Pokaż/Ukryj odpowiednie KAFLE KATEGORII
+            const allTiles = document.querySelectorAll('.category-tile');
+            allTiles.forEach(tile => {
+                if(tile.classList.contains('type-' + type)) {
+                    tile.classList.remove('section-hidden');
+                } else {
+                    tile.classList.add('section-hidden');
+                }
+            });
+
+            // Jeśli użytkownik był w galerii, wyrzuć go do widoku kategorii
+            backToCategories();
+        }
+
+        // 2. Wejście w kategorię
+        function openCategory(catClass, title) {
+            // Ukryj widok kategorii, Pokaż widok galerii
+            categoriesView.classList.add('section-hidden');
+            galleryView.classList.remove('section-hidden');
+
+            // Ustaw tytuł
+            galleryTitle.textContent = title;
+
+            // Filtruj zdjęcia w galerii
+            const images = document.querySelectorAll('.gallery-image');
+            images.forEach(img => {
+                if(img.classList.contains('cat-' + catClass)) {
+                    img.classList.remove('section-hidden');
+                } else {
+                    img.classList.add('section-hidden');
+                }
+            });
+
+            // Scroll do góry
+            window.scrollTo(0, 0);
+        }
+
+        // 3. Powrót do kafelków
+        function backToCategories() {
+            categoriesView.classList.remove('section-hidden');
+            galleryView.classList.add('section-hidden');
+        }
+
+        // Lightbox Logic
+        const lightbox = document.getElementById('lightbox');
+        const lightboxContent = document.getElementById('lightbox-content');
+
+        function openLightbox(element) {
+            const imgSrc = element.querySelector('img').src;
+            lightboxContent.innerHTML = `<img src="${imgSrc}">`;
+            lightbox.classList.add('active');
+        }
+
+        function openLightboxVideo(element) {
+            const videoSrc = element.getAttribute('data-video-src');
+            lightboxContent.innerHTML = `<iframe width="900" height="506" src="${videoSrc}" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
+            lightbox.classList.add('active');
+        }
+
+        function closeLightbox(e) {
+            if (e.target !== lightboxContent && !lightboxContent.contains(e.target) || e.target.classList.contains('lightbox-close')) {
+                lightbox.classList.remove('active');
+                lightboxContent.innerHTML = '';
+            }
+        }
+
+        // Start: Ustaw domyślnie FOTO (Ukryj kafle wideo)
+        window.onload = function() {
+            const videoTiles = document.querySelectorAll('.type-wideo');
+            videoTiles.forEach(t => t.classList.add('section-hidden'));
+        };
+    </script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const hamburger = document.querySelector(".hamburger");
+        const navMenu = document.querySelector("nav");
+        const navLinks = document.querySelectorAll("nav a");
+
+        // Sprawdzamy czy elementy istnieją, żeby nie było błędu
+        if (hamburger && navMenu) {
+
+            // Obsługa kliknięcia w hamburgera
+            hamburger.addEventListener("click", () => {
+                hamburger.classList.toggle("active");
+                navMenu.classList.toggle("active");
+            });
+
+            // Zamykanie menu po kliknięciu w link
+            navLinks.forEach(n => n.addEventListener("click", () => {
+                hamburger.classList.remove("active");
+                navMenu.classList.remove("active");
+            }));
+        } else {
+            console.error("BŁĄD: Nie znaleziono klasy .hamburger lub nav w HTML. Sprawdź czy wkleiłeś kod HTML z Kroku 1.");
+        }
+    });
+</script>
+</body>
+</html>

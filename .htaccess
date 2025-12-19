@@ -1,0 +1,17 @@
+Options -MultiViews
+RewriteEngine On
+RewriteBase /
+
+# 1. Jeśli ktoś wejdzie na "index.html", przekieruj go na samą domenę (bez końcówki)
+RewriteCond %{THE_REQUEST} ^.*/index\.html
+RewriteRule ^(.*)index\.html$ /$1 [R=301,L]
+
+# 2. Usuwanie .html z innych stron (np. o-nas.html -> o-nas)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.*)$ $1.html [L]
+
+# 3. Jeśli ktoś wpisze ręcznie "o-nas.html", przekieruj go na "o-nas"
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /.*\.html\ HTTP/
+RewriteCond %{REQUEST_URI} !^/index\.html
+RewriteRule ^(.*)\.html$ /$1 [R=301,L]
